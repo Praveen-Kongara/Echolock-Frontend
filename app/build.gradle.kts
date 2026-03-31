@@ -5,13 +5,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.echolock"
-    compileSdk = 34
+    namespace = "com.simats.echolock"
+    compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.echolock"
-        minSdk = 24
-        targetSdk = 34
+        applicationId = "com.simats.echolock"
+        minSdk =24
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -38,10 +38,6 @@ android {
 
     buildFeatures {
         compose = true
-    }
-
-    composeOptions {
-        kotlinCompilerExtensionVersion = "1.5.3"
     }
 }
 
@@ -71,6 +67,9 @@ dependencies {
 
     // ---------- IMAGE ----------
     implementation("io.coil-kt:coil-compose:2.5.0")
+    
+    // ---------- BILLING ----------
+    implementation(libs.android.billing)
 
     // ---------- DEBUG ----------
     debugImplementation(libs.androidx.compose.ui.tooling)
